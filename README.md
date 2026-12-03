@@ -1,63 +1,97 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="Owen Nsofu, Software Engineer in Lusaka, Zambia. I design, build and ship mobile and web apps, from the first sketch to the App Store." src="assets/banner-light.svg" width="100%"></picture>
 
-# Hi, I'm Owen Nsofu 👋
-
-**Software engineer in Lusaka, Zambia.** I build mobile and web apps end to end, from the first sketch to the App Store.
-
-[owennsofu.com](https://owennsofu.com) · [LinkedIn](https://www.linkedin.com/in/owen-nsofu-93169b300) · [owennsofu01@gmail.com](mailto:owennsofu01@gmail.com) · [Blog](https://owennsofu.substack.com)
-
-</div>
+<p align="center">
+  <a href="https://owennsofu.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img alt="Website: owennsofu.com" src="assets/link-website-light.svg" height="40"></picture></a>
+  <a href="https://www.linkedin.com/in/owen-nsofu-93169b300"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img alt="LinkedIn" src="assets/link-linkedin-light.svg" height="40"></picture></a>
+  <a href="mailto:owennsofu01@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img alt="Email: owennsofu01@gmail.com" src="assets/link-email-light.svg" height="40"></picture></a>
+  <a href="https://owennsofu.substack.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-blog-dark.svg"><img alt="Blog on Substack" src="assets/link-blog-light.svg" height="40"></picture></a>
+</p>
 
 ## About me
 
-- 💼 **Software Engineer at Hush Solutions Limited**, building [Hush TMS](https://hushtms.com), a time-management platform for BPO teams
-- 🚀 **Founder of [Owenito Innovations](https://owenitoinnovations.com)**, where I've shipped 8 apps to the App Store and Google Play
-- 🤖 I add AI where it solves a real problem: crop-disease detection with TensorFlow, study and content tools on the OpenAI API, and a RAG chatbot on Gemini
-- 🎓 BSc Computer Science, Mulungushi University · Certificates in Cloud Computing and IoT (Huawei, Cisco)
+I'm a software engineer in Lusaka, Zambia who designs, builds and ships production apps. At **Hush Solutions Limited** I'm building [Hush TMS](https://hushtms.com), a time-management platform for BPO teams. As founder of **[Owenito Innovations](https://owenitoinnovations.com)**, I've published 8 apps on the App Store and Google Play. I care about clean UI, scalable systems and products built around the people who use them.
+
+Outside of code you'll find me designing, playing soccer or games, reading, or listening to music.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg"><img alt="8 apps shipped on the App Store and Google Play; 6 web products; 3+ years building; 4 certifications from the Linux Foundation, Huawei and Cisco." src="assets/highlights-light.svg" width="100%"></picture>
 
 ## Tech stack
 
-| | |
-| --- | --- |
-| **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![Android](https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
-| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
-| **AI / ML** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) |
-| **Cloud & tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img alt="Mobile: Flutter, Dart, Firebase, Android, iOS, Google Maps. Frontend: React, TypeScript, JavaScript, Tailwind CSS, Vite, HTML, CSS. Backend and data: Node.js, Express, Python, Flask, PHP, Prisma, PostgreSQL, MySQL, Supabase, SQLite. AI, cloud and tools: TensorFlow, OpenAI API, Gemini, Docker, Google Cloud, Vercel, Render, Linux, Git, GitHub, Figma." src="assets/stack-light.svg" width="100%"></picture>
 
 ## Apps I've shipped
 
-| App | What it does | Built with | Get it |
-| --- | --- | --- | --- |
-| **CarLynk** | Car marketplace connecting buyers and sellers across Zambia, with in-app chat and new-listing alerts | Flutter · Firebase · Google APIs | [App Store](https://apps.apple.com/us/app/carlynk-buy-sell-cars/id6788877603) · [Google Play](https://play.google.com/store/apps/details?id=com.owenito.zamcardeals) · [Web](https://car-lynk.com) |
-| **EstateEase** | List, buy and rent property, with map search and messaging with owners | Flutter · Firebase · Google Maps | [App Store](https://apps.apple.com/app/estateease-property-estate/id6789025606) · [Google Play](https://play.google.com/store/apps/details?id=com.owennsofu.business) |
-| **ProfitPulse** | Sales, expenses and profit for small sellers, with offline checkout and barcode scanning | Flutter · Firebase | [App Store](https://apps.apple.com/app/profitpulse-sales-expenses/id6797017823) |
-| **FarmGuard AI** | Detects tomato diseases from a photo, plus weather and a produce marketplace | Flutter · TensorFlow · ML Kit | [App Store](https://apps.apple.com/app/farmguard-ai/id6796224010) |
-| **HomeGuard** | Bills, subscriptions and budgets, with due-date and free-trial reminders | Flutter · Firebase | [App Store](https://apps.apple.com/app/homeguard-bills-budget/id6807146276) |
-| **Bible GameHive** | Bible trivia with four difficulty levels, a narrated Kid Mode, streaks and badges | Flutter · Firebase · Hive | [App Store](https://apps.apple.com/app/bible-gamehive-quizzes-trivia/id6797326456) |
-| **GameHive** | Puzzle, word-search and memory games for all ages | Flutter · Firebase | [App Store](https://apps.apple.com/app/gamehive-puzzle-brain-games/id6786838717) · [Google Play](https://play.google.com/store/apps/details?id=com.owennsofu.gamhub) |
-| **MindBench** | AI study planner with flashcards, reminders, note summaries and a Pomodoro timer | Flutter · OpenAI API | [Google Play](https://play.google.com/store/apps/details?id=com.owennsofu.mindbench) |
+<p align="center">
+  <a href="https://apps.apple.com/us/app/carlynk-buy-sell-cars/id6788877603"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-carlynk-dark.svg"><img alt="CarLynk: car marketplace for Zambia with search, in-app chat and new-listing alerts. Flutter, Firebase, Google Maps." src="assets/card-carlynk-light.svg" width="49%"></picture></a>
+  <a href="https://apps.apple.com/app/estateease-property-estate/id6789025606"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-estateease-dark.svg"><img alt="EstateEase: list, buy and rent property with map search and in-app messaging. Flutter, Firebase, Google Maps." src="assets/card-estateease-light.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://apps.apple.com/app/profitpulse-sales-expenses/id6797017823"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-profitpulse-dark.svg"><img alt="ProfitPulse: sales, expenses and profit for small sellers, with offline checkout and barcode scanning. Flutter, Firebase." src="assets/card-profitpulse-light.svg" width="49%"></picture></a>
+  <a href="https://apps.apple.com/app/farmguard-ai/id6796224010"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-farmguard-dark.svg"><img alt="FarmGuard AI: spots tomato diseases from a photo, plus weather and a produce marketplace. Flutter, TensorFlow, ML Kit." src="assets/card-farmguard-light.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://apps.apple.com/app/homeguard-bills-budget/id6807146276"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-homeguard-dark.svg"><img alt="HomeGuard: bills, subscriptions and budgets with due-date and free-trial reminders. Flutter, Firebase." src="assets/card-homeguard-light.svg" width="49%"></picture></a>
+  <a href="https://apps.apple.com/app/bible-gamehive-quizzes-trivia/id6797326456"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bible-gamehive-dark.svg"><img alt="Bible GameHive: Bible trivia with four difficulty levels, a narrated Kid Mode, streaks and badges. Flutter, Firebase, Hive." src="assets/card-bible-gamehive-light.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://apps.apple.com/app/gamehive-puzzle-brain-games/id6786838717"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gamehive-dark.svg"><img alt="GameHive: art puzzles, word search, emoji and memory games for all ages. Flutter, Firebase." src="assets/card-gamehive-light.svg" width="49%"></picture></a>
+  <a href="https://play.google.com/store/apps/details?id=com.owennsofu.mindbench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mindbench-dark.svg"><img alt="MindBench: AI study planner with flashcards, reminders, note summaries and a Pomodoro timer. Flutter, OpenAI API." src="assets/card-mindbench-light.svg" width="49%"></picture></a>
+</p>
+
+<p align="center"><sub>Also on Google Play: <a href="https://play.google.com/store/apps/details?id=com.owenito.zamcardeals">CarLynk</a> · <a href="https://play.google.com/store/apps/details?id=com.owennsofu.business">EstateEase</a> · <a href="https://play.google.com/store/apps/details?id=com.owennsofu.gamhub">GameHive</a> · CarLynk on the web: <a href="https://car-lynk.com">car-lynk.com</a></sub></p>
 
 ## Web platforms
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **[Hush TMS](https://hushtms.com)** | Attendance, scheduling, leave and productivity management for BPO teams | React · Node.js · Prisma · PostgreSQL |
-| **[ScanTix](https://scantix.io)** | QR ticket scanning and attendee check-in for events of any size | React · Node.js · MySQL |
-| **[PostGenZA](https://postgenza.com)** *(in progress)* | Turns text, images or voice notes into social-media posts you can preview and schedule | React · Python · OpenAI API |
+<p align="center">
+  <a href="https://hushtms.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hush-tms-dark.svg"><img alt="Hush TMS (in progress): attendance, scheduling, leave and productivity management for BPO teams. React, Node.js, Prisma, PostgreSQL." src="assets/card-hush-tms-light.svg" width="49%"></picture></a>
+  <a href="https://scantix.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scantix-dark.svg"><img alt="ScanTix: QR ticket scanning and attendee check-in for events. React, Node.js, MySQL." src="assets/card-scantix-light.svg" width="49%"></picture></a>
+</p>
 
-I've also built company websites for [ACIG Zambia](https://acigzambia.com), [Clock Tower Gems](https://clocktowergems.com) and [Hush BPO Services](https://hushbposervices.com).
+<p align="center">
+  <a href="https://postgenza.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-postgenza-dark.svg"><img alt="PostGenZA (in progress): turns text, images or voice notes into social media posts. React, Python, OpenAI API." src="assets/card-postgenza-light.svg" width="49%"></picture></a>
+  <a href="https://owennsofu.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-client-sites-dark.svg"><img alt="Client websites: ACIG Zambia, Clock Tower Gems and Hush BPO Services. React, Node.js, PostgreSQL." src="assets/card-client-sites-light.svg" width="49%"></picture></a>
+</p>
 
-## Open-source highlights
+<p align="center"><sub>Client websites: <a href="https://acigzambia.com">ACIG Zambia</a> · <a href="https://clocktowergems.com">Clock Tower Gems</a> · <a href="https://hushbposervices.com">Hush BPO Services</a></sub></p>
 
-| Repository | What it is | Built with |
-| --- | --- | --- |
-| **[WhistleBS](https://github.com/owennsofu01/WhistleBS)** | Confidential whistleblowing case management: anonymous reports, encrypted reporter identity, role-based triage | TypeScript · Express · PostgreSQL · React · Docker |
-| **[POS Terminal](https://github.com/owennsofu01/pos-system)** | Full-stack point of sale: checkout, inventory with an audit trail, customer loyalty and reports | TypeScript · Express · MySQL · React |
-| **[Sunday School Register](https://github.com/owennsofu01/sunday-school)** | Records, attendance and finances for a congregation's Sunday School, as an installable web app | JavaScript · Supabase |
-| **[Portfolio](https://github.com/owennsofu01/portfolio)** | The source of [owennsofu.com](https://owennsofu.com), with pre-rendered pages for SEO | React · TypeScript · Vite · Tailwind CSS |
+## Open source
+
+<p align="center">
+  <a href="https://github.com/owennsofu01/WhistleBS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-whistlebs-dark.svg"><img alt="WhistleBS: confidential whistleblowing case management with encrypted reporter identity. TypeScript, Express, PostgreSQL, React." src="assets/card-whistlebs-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/owennsofu01/pos-system"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pos-terminal-dark.svg"><img alt="POS Terminal: full-stack point of sale with checkout, inventory audit trail, loyalty and reports. TypeScript, Express, MySQL, React." src="assets/card-pos-terminal-light.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/owennsofu01/sunday-school"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sunday-school-dark.svg"><img alt="Sunday School Register: records, attendance and finances for St Philips Congregation, as an installable web app. JavaScript, Supabase." src="assets/card-sunday-school-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/owennsofu01/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg"><img alt="Portfolio: the source of owennsofu.com, with pre-rendered pages for SEO. React, TypeScript, Vite, Tailwind CSS." src="assets/card-portfolio-light.svg" width="49%"></picture></a>
+</p>
+
+## Experience
+
+**Software Engineer** · Hush Solutions Limited · *Sep 2025 – present*<br>
+Building [Hush TMS](https://hushtms.com) for BPO teams, plus company websites such as [Clock Tower Gems](https://clocktowergems.com) and [ACIG Zambia](https://acigzambia.com) with React, Node.js and PostgreSQL.
+
+**Founder** · Owenito Innovations · *Zambia*<br>
+A software and design studio building mobile apps, websites and digital products, with apps published on the App Store and Google Play.
+
+**Freelance Graphic Designer** · Self-employed · *Jan 2023 – present*<br>
+Posters, social media graphics, brand assets and promotional visuals for apps and businesses.
+
+**IT Support Intern** · Mulungushi University · *Jan – Mar 2023*<br>
+Maintained network systems, installed and supported software, fixed hardware faults and helped staff and students.
+
+## Education and certifications
+
+- **BSc Computer Science**, Mulungushi University · *2020 – 2024*
+- **Cybersecurity Essentials (LFC108)**, The Linux Foundation · *2026*
+- **Cloud Computing** and **Internet of Things**, Huawei · *2024*
+- **Introduction to IoT**, Cisco · *2024*
 
 ## Let's work together
 
 Have an app or website in mind? Email me at [owennsofu01@gmail.com](mailto:owennsofu01@gmail.com), message me on [LinkedIn](https://www.linkedin.com/in/owen-nsofu-93169b300), or see more of my work at [owennsofu.com](https://owennsofu.com).
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img alt="" src="assets/footer-light.svg" width="100%"></picture>
