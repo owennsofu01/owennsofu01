@@ -69,26 +69,9 @@ Outside of code you'll find me designing, playing soccer or games, reading, or l
   <a href="https://github.com/owennsofu01/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg"><img alt="Portfolio: the source of owennsofu.com, with pre-rendered pages for SEO. React, TypeScript, Vite, Tailwind CSS." src="assets/card-portfolio-light.svg" width="49%"></picture></a>
 </p>
 
-## Experience
+## Experience and education
 
-**Software Engineer** · Hush Solutions Limited · *Sep 2025 – present*<br>
-Building [Hush TMS](https://hushtms.com) for BPO teams, plus company websites such as [Clock Tower Gems](https://clocktowergems.com) and [ACIG Zambia](https://acigzambia.com) with React, Node.js and PostgreSQL.
-
-**Founder** · Owenito Innovations · *Zambia*<br>
-A software and design studio building mobile apps, websites and digital products, with apps published on the App Store and Google Play.
-
-**Freelance Graphic Designer** · Self-employed · *Jan 2023 – present*<br>
-Posters, social media graphics, brand assets and promotional visuals for apps and businesses.
-
-**IT Support Intern** · Mulungushi University · *Jan – Mar 2023*<br>
-Maintained network systems, installed and supported software, fixed hardware faults and helped staff and students.
-
-## Education and certifications
-
-- **BSc Computer Science**, Mulungushi University · *2020 – 2024*
-- **Cybersecurity Essentials (LFC108)**, The Linux Foundation · *2026*
-- **Cloud Computing** and **Internet of Things**, Huawei · *2024*
-- **Introduction to IoT**, Cisco · *2024*
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img alt="Experience: Software Engineer at Hush Solutions Limited (Sep 2025 to present), building Hush TMS and company websites with React, Node.js and PostgreSQL. Founder of Owenito Innovations, a software and design studio with 8 apps on the App Store and Google Play. Freelance Graphic Designer (Jan 2023 to present). IT Support Intern at Mulungushi University (Jan to Mar 2023). Education and certifications: BSc Computer Science, Mulungushi University (2020 to 2024); Cybersecurity Essentials (LFC108), The Linux Foundation (2026); Cloud Computing and Internet of Things, Huawei (2024); Introduction to IoT, Cisco (2024)." src="assets/timeline-light.svg" width="100%"></picture>
 
 ## Let's work together
 
