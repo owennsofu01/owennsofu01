@@ -73,6 +73,10 @@ Outside of code you'll find me designing, playing soccer or games, reading, or l
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img alt="Experience: Software Engineer at Hush Solutions Limited (Sep 2025 to present), building Hush TMS and company websites with React, Node.js and PostgreSQL. Founder of Owenito Innovations, a software and design studio with 8 apps on the App Store and Google Play. Freelance Graphic Designer (Jan 2023 to present). IT Support Intern at Mulungushi University (Jan to Mar 2023). Education and certifications: BSc Computer Science, Mulungushi University (2020 to 2024); Cybersecurity Essentials (LFC108), The Linux Foundation (2026); Cloud Computing and Internet of Things, Huawei (2024); Introduction to IoT, Cisco (2024)." src="assets/timeline-light.svg" width="100%"></picture>
 
+## GitHub activity
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/owennsofu01/owennsofu01/output/snake-dark.svg"><img alt="A snake moving across Owen's GitHub contribution graph, eating each day's contributions." src="https://raw.githubusercontent.com/owennsofu01/owennsofu01/output/snake-light.svg" width="100%"></picture>
+
 ## Let's work together
 
 Have an app or website in mind? Email me at [owennsofu01@gmail.com](mailto:owennsofu01@gmail.com), message me on [LinkedIn](https://www.linkedin.com/in/owen-nsofu-93169b300), or see more of my work at [owennsofu.com](https://owennsofu.com).
